@@ -9,3 +9,4 @@ pillow
 jupyter
 ipykernel
 tqdm
+streamlit

@@ -18,6 +18,7 @@ Intel_Image_Classification/
 # Trained model artifacts
 models/*.keras
 models/*.h5
+!models/cnn_v1.keras
 
 # Operating-system files
 .DS_Store
